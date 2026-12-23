@@ -121,7 +121,7 @@
                 <div class="section-content">
                     <div class="row">
                         <div class="col-md-8 lead-col">
-                            <p class="lead text-secondary">Machine Learning Engineer with a PhD in Human-AI Interaction and 6 years of combined industry and research experience in AI and ML. Specialises in building, evaluating and deploying production ML and LLM systems, with a focus on multi-agent orchestration, agent evaluation and model optimisation.</p>
+                            <p class="lead text-secondary">Machine Learning Engineer with a PhD in Human-AI Interaction. Builds and deploys production LLM systems at Cleo, specialising in multi-agent orchestration, agent evaluation and model optimisation.</p>
                             <a href="docs/Federico_Milana_CV.pdf" download class="cv-link">
                                 <i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)
                             </a>
@@ -139,13 +139,11 @@
                                 <p class="timeline-period">September 2025 – Present</p>
                                 <p class="timeline-location">Cleo</p>
                                 <ul class="timeline-details">
-                                    <li>Owned improvements to tool functionality and escalation logic in Cleo’s multi-agent AI chat, reducing weekly conversations flagged for customer support handoff failures by 63% (~19,000 to ~7,000) and recovering previously missed escalations (+19% in completed handoffs).</li>
-                                    <li>Developed and benchmarked encoder-only BERT and LLM-based routing architectures, including a Gemma-4B router later deployed to production (88% routing accuracy) and an alternative with comparable accuracy and ~100 ms lower latency.</li>
-                                    <li>Established and drove adoption of a standardised human-labelled benchmark for multi-agent tool-call accuracy, enabling consistent regression testing of model and prompt changes.</li>
-                                    <li>Instrumented Cleo’s AI chat using OpenTelemetry and Arize, capturing agent responses and tool-driven UI actions, and calibrated an LLM-as-a-judge support handoff evaluator achieving 0.92 agreement with human annotations (Gwet’s AC1).</li>
-                                    <li>Distilled GPT-5’s transaction categorisation capabilities into Llama-3.1-8B using task-specific LoRA adapters, SFT and DPO with distributed training on four NVIDIA A10 GPUs (FSDP), deploying it within Cleo’s multi-layered transaction enrichment system. Improved top-level categorisation accuracy from 55% to 83.3%, approaching GPT-5’s 84.1% on ~2,000 held-out human-labelled examples.</li>
-                                    <li>Owned end-to-end development and deployment of a multimodal AI service for Growth Marketing, co-designing a 26-attribute taxonomy with stakeholders and combining GPT vision and Whisper to generate thousands of creative asset labels daily through automated Airflow and Kubernetes pipelines.</li>
-                                    <li>Built and deployed Python data, training, inference and evaluation pipelines using Flyte, MLflow, AWS, Docker and Kubernetes.</li>
+                                    <li>Owned improvements to tool functionality and escalation logic in Cleo’s multi-agent AI chat, reducing weekly conversations flagged for customer support handoff failures by 63% and recovering previously missed escalations (+19% in completed handoffs).</li>
+                                    <li>Improved Cleo’s Gemma-4B multi-agent router through systematic error analysis, prompt optimisation and shadow testing on live traffic, increasing routing accuracy from 81% to 88% and deploying the changes to production.</li>
+                                    <li>Drove adoption of a human-labelled benchmark for multi-agent tool-call regression testing. Implemented OpenTelemetry and Arize instrumentation and calibrated an LLM-as-a-judge handoff evaluator achieving 0.92 agreement with human annotations (Gwet’s AC1).</li>
+                                    <li>Distilled GPT-5’s transaction categorisation capabilities into Llama-3.1-8B using task-specific LoRA adapters, SFT and DPO with distributed training (FSDP) across four NVIDIA A10 GPUs. Improved top-level categorisation accuracy from 55% with the untuned model to 83.3%, approaching GPT-5’s 84.1% on ~2,000 held-out human-labelled examples. Deployed the model within Cleo’s multi-layered transaction enrichment system.</li>
+                                    <li>Built and deployed a multimodal AI service for Growth Marketing, co-designing a 26-attribute taxonomy with stakeholders and combining GPT vision and Whisper to generate thousands of creative asset labels daily through automated Airflow and Kubernetes pipelines.</li>
                                 </ul>
                             </div>
                         </div>
@@ -180,7 +178,7 @@
                         <div class="timeline-item">
                             <div class="timeline-content">
                                 <h3 class="timeline-title">Agentic AI &amp; LLMs</h3>
-                                <p class="timeline-details">Multi-agent orchestration, routing, tool calling, prompt engineering, LLM evaluation, LLM observability, LLM-as-a-judge, regression evaluation, human-labelled golden sets, OpenAI API, Anthropic API, Hugging Face Transformers, PEFT, LoRA, TRL, vLLM</p>
+                                <p class="timeline-details">Multi-agent orchestration, routing, tool calling, prompt engineering, LLM evaluation, LLM observability, OpenTelemetry, Arize, LLM-as-a-judge, regression evaluation, human-labelled golden sets, OpenAI API, Anthropic API, Hugging Face Transformers, PEFT, LoRA, TRL, vLLM</p>
                                 <h3 class="timeline-title">Machine Learning &amp; Engineering</h3>
                                 <p class="timeline-details">Python, SQL, PyTorch, scikit-learn, XGBoost, NLP, model distillation, supervised fine-tuning (SFT), direct preference optimisation (DPO), distributed training (FSDP), Git, CI/CD, Docker, Kubernetes, AWS, Flyte, MLflow, Airflow, Redshift</p>
                                 <h3 class="timeline-title">Research</h3>

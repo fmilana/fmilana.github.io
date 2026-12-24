@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Federico Milana | Machine Learning Engineer</title>
-    <meta name="description" content="Federico Milana is a machine learning engineer specialising in production agentic AI, multi-agent orchestration, LLM evaluation and model optimisation.">
+    <meta name="description" content="Federico Milana is a machine learning engineer (PhD) specialising in agentic AI, LLMs and evaluation — multi-agent orchestration, LLM evaluation and model optimisation.">
     <meta property="og:title" content="Federico Milana | Machine Learning Engineer">
-    <meta property="og:description" content="Production agentic AI, LLM evaluation and human-AI interaction.">
+    <meta property="og:description" content="Agentic AI, LLMs and evaluation. Production multi-agent systems and LLM evaluation.">
     <meta property="og:url" content="https://fmilana.com/">
     <meta property="og:type" content="website">
     <!-- Bootstrap CSS -->
@@ -50,7 +50,7 @@
             </div>
             <div>
                 <h1 class="display-4 fw-bold mb-3">Federico Milana</h1>
-                <p class="lead fs-5 text-light mb-3">Machine Learning Engineer</p>
+                <p class="lead fs-5 text-light mb-3">Machine Learning Engineer (PhD) | Agentic AI, LLMs &amp; Evaluation</p>
                 <div class="social-links">
                     <a href="https://linkedin.com/in/fmilana" target="_blank" class="social-icon">
                         <i class="fab fa-linkedin"></i>
@@ -121,7 +121,7 @@
                 <div class="section-content">
                     <div class="row">
                         <div class="col-md-8 lead-col">
-                            <p class="lead text-secondary">Machine Learning Engineer with a PhD in Human-AI Interaction. Builds and deploys production LLM systems at Cleo, specialising in multi-agent orchestration, agent evaluation and model optimisation.</p>
+                            <p class="lead text-secondary">Machine Learning Engineer (PhD) | Agentic AI, LLMs &amp; Evaluation. Builds and deploys production LLM systems at Cleo, specialising in multi-agent orchestration, evaluation and model optimisation.</p>
                             <a href="docs/Federico_Milana_CV.pdf" download class="cv-link">
                                 <i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)
                             </a>
@@ -139,22 +139,11 @@
                                 <p class="timeline-period">September 2025 – Present</p>
                                 <p class="timeline-location">Cleo</p>
                                 <ul class="timeline-details">
-                                    <li>Owned improvements to tool functionality and escalation logic in Cleo’s multi-agent AI chat, reducing weekly conversations flagged for customer support handoff failures by 63% and recovering previously missed escalations (+19% in completed handoffs).</li>
-                                    <li>Improved Cleo’s Gemma-4B multi-agent router through systematic error analysis, prompt optimisation and shadow testing on live traffic, increasing routing accuracy from 81% to 88% and deploying the changes to production.</li>
-                                    <li>Drove adoption of a human-labelled benchmark for multi-agent tool-call regression testing. Implemented OpenTelemetry and Arize instrumentation and calibrated an LLM-as-a-judge handoff evaluator achieving 0.92 agreement with human annotations (Gwet’s AC1).</li>
-                                    <li>Distilled GPT-5’s transaction categorisation capabilities into Llama-3.1-8B using task-specific LoRA adapters, SFT and DPO with distributed training (FSDP) across four NVIDIA A10 GPUs. Improved top-level categorisation accuracy from 55% with the untuned model to 83.3%, approaching GPT-5’s 84.1% on ~2,000 held-out human-labelled examples. Deployed the model within Cleo’s multi-layered transaction enrichment system.</li>
-                                    <li>Built and deployed a multimodal AI service for Growth Marketing, co-designing a 26-attribute taxonomy with stakeholders and combining GPT vision and Whisper to generate thousands of creative asset labels daily through automated Airflow and Kubernetes pipelines.</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3 class="timeline-title"><span class="company-logo-container"><img src="res/ucl_logo.png" class="company-logo" alt="UCL logo">Postgraduate Teaching Assistant</span></h3>
-                                <p class="timeline-period">January 2021 – May 2024</p>
-                                <p class="timeline-location">University College London</p>
-                                <ul class="timeline-details">
-                                    <li>Assisted with practical Python tutorials and assessed coursework for MSc Human-Computer Interaction students.</li>
-                                    <li>Supported the Data Visualization and Affective Interaction modules.</li>
+                                    <li>Owned tool and escalation improvements in Cleo’s multi-agent AI chat, reducing weekly conversations flagged for customer support handoff failures by 63% and increasing completed handoffs by 19%.</li>
+                                    <li>Improved routing accuracy of Cleo’s production Gemma-4B multi-agent router from 81% to 88% through error analysis, prompt optimisation and shadow testing on live traffic.</li>
+                                    <li>Implemented OpenTelemetry and Arize instrumentation and calibrated an LLM-as-a-judge handoff evaluator to 0.92 agreement with human annotations (Gwet’s AC1).</li>
+                                    <li>Distilled GPT-5 transaction categorisation into a production Llama-3.1-8B model using LoRA, SFT and DPO with FSDP across four NVIDIA A10 GPUs, improving top-level accuracy from 55% to 83.3% (GPT-5: 84.1%).</li>
+                                    <li>Shipped a multimodal Growth Marketing service using a co-designed 26-attribute taxonomy, GPT vision and Whisper to generate thousands of creative asset labels daily via Airflow and Kubernetes.</li>
                                 </ul>
                             </div>
                         </div>
@@ -164,7 +153,7 @@
                                 <p class="timeline-period">August – November 2019</p>
                                 <p class="timeline-location">University College London</p>
                                 <ul class="timeline-details">
-                                    <li>Evaluated the effects of chatbot interface design, including reply suggestions and response variability, on user trust and autonomy delegation.</li>
+                                    <li>Conducted a 64-participant factorial chatbot user study (published at ACM CUI 2023), finding statistically significant increases in advice-following with reply suggestion buttons (59% to 77%) and varied responses (61% to 75%).</li>
                                 </ul>
                             </div>
                         </div>
@@ -177,12 +166,31 @@
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="timeline-content">
-                                <h3 class="timeline-title">Agentic AI &amp; LLMs</h3>
-                                <p class="timeline-details">Multi-agent orchestration, routing, tool calling, prompt engineering, LLM evaluation, LLM observability, OpenTelemetry, Arize, LLM-as-a-judge, regression evaluation, human-labelled golden sets, OpenAI API, Anthropic API, Hugging Face Transformers, PEFT, LoRA, TRL, vLLM</p>
-                                <h3 class="timeline-title">Machine Learning &amp; Engineering</h3>
-                                <p class="timeline-details">Python, SQL, PyTorch, scikit-learn, XGBoost, NLP, model distillation, supervised fine-tuning (SFT), direct preference optimisation (DPO), distributed training (FSDP), Git, CI/CD, Docker, Kubernetes, AWS, Flyte, MLflow, Airflow, Redshift</p>
-                                <h3 class="timeline-title">Research</h3>
-                                <p class="timeline-details">Human-AI interaction, user studies, experimental design, model explainability and quantitative and qualitative analysis.</p>
+                                <h3 class="timeline-title">Agentic AI &amp; Evaluation</h3>
+                                <p class="timeline-details">Multi-agent orchestration, routing, tool calling, prompt engineering, LLM-as-a-judge, LLM evaluation, regression evaluation, human-labelled golden sets, LLM observability, OpenTelemetry, Arize</p>
+                                <h3 class="timeline-title">LLM Engineering</h3>
+                                <p class="timeline-details">Model distillation, distributed training (FSDP), supervised fine-tuning (SFT), direct preference optimisation (DPO), LoRA, PEFT, TRL, Hugging Face Transformers, vLLM, OpenAI API, Anthropic API</p>
+                                <h3 class="timeline-title">Machine Learning &amp; Infrastructure</h3>
+                                <p class="timeline-details">Python, SQL, PyTorch, scikit-learn, XGBoost, NLP, Git, CI/CD, Docker, Kubernetes, AWS, Flyte, MLflow, Airflow, Redshift</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="personal-projects">
+                <h2 class="section-title">Personal Projects</h2>
+                <div class="section-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Job Search Copilot</h3>
+                                <p class="timeline-details">Built a stateful LangGraph multi-agent system for job discovery, CV matching and application drafting with structured tools, persistent checkpoints, human-in-the-loop approvals and regression evals for ranking and workflow reliability.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Conversational Persona</h3>
+                                <p class="timeline-details">Fine-tuned Llama-3-8B-Instruct to emulate a speaker’s bilingual messaging style using speaker-tagged context windows, double-quantised NF4 QLoRA and completion-only SFT (PEFT/TRL), with held-out conversation validation.</p>
                             </div>
                         </div>
                     </div>
@@ -195,11 +203,11 @@
                         <div class="timeline-item">
                             <div class="timeline-content">
                                 <h3 class="timeline-title"><span class="company-logo-container"><img src="res/ucl_logo.png" class="company-logo" alt="UCL logo">PhD Human-AI Interaction in Machine Learning</span></h3>
-                                <p class="timeline-period">September 2020 – November 2024</p>
+                                <p class="timeline-period">2020 – 2024</p>
                                 <p class="timeline-location">University College London</p>
                                 <ul class="timeline-details">
-                                    <li>Developed a human-in-the-loop, multi-label NLP system for qualitative text analysis, combining sentence embeddings, XGBoost and interactive model retraining. Investigated AI explainability (LIME, SHAP and LLM-generated explanations) and human-AI interaction through studies involving 200+ participants.</li>
-                                    <li>Thesis: Evaluating Interaction with Machine Learning Text Classifiers and Interpretability Techniques</li>
+                                    <li>Developed a human-in-the-loop, multi-label NLP system for qualitative text analysis using sentence embeddings, XGBoost and interactive model retraining.</li>
+                                    <li>Evaluated AI explainability techniques (LIME, SHAP and LLM-generated explanations) and human-AI interaction through mixed-methods user studies involving 200+ participants.</li>
                                 </ul>
                                 <a href="docs/Federico_Milana_PhD_Thesis.pdf" download class="thesis-link"><i class="fas fa-download" aria-hidden="true"></i> Download Thesis</a>
                             </div>
@@ -207,11 +215,10 @@
                         <div class="timeline-item">
                             <div class="timeline-content">
                                 <h3 class="timeline-title"><span class="company-logo-container"><img src="res/ucl_logo.png" class="company-logo" alt="UCL logo">MSc Human-Computer Interaction</span></h3>
-                                <p class="timeline-period">September 2018 – August 2019</p>
+                                <p class="timeline-period">2018 – 2019</p>
                                 <p class="timeline-location">University College London</p>
                                 <ul class="timeline-details">
-                                    <li>Distinction, Dean’s List (top 5%).</li>
-                                    <li>Thesis: Investigating the Effects of Reply Suggestions on User Trust in Chatbot Applications</li>
+                                    <li>Distinction; Dean’s List (top 5%).</li>
                                 </ul>
                                 <a href="docs/Federico_Milana_MSc_Thesis.pdf" download class="thesis-link"><i class="fas fa-download" aria-hidden="true"></i> Download Thesis</a>
                             </div>
@@ -219,11 +226,10 @@
                         <div class="timeline-item">
                             <div class="timeline-content">
                                 <h3 class="timeline-title"><span class="company-logo-container"><img src="res/kcl_logo.png" class="company-logo" alt="King’s College London logo">BSc Computer Science</span></h3>
-                                <p class="timeline-period">September 2015 – July 2018</p>
+                                <p class="timeline-period">2015 – 2018</p>
                                 <p class="timeline-location">King’s College London</p>
                                 <ul class="timeline-details">
-                                    <li>First-class honours. Specialisation in Software Engineering.</li>
-                                    <li>Thesis: Getting Things Done: A Context-Aware Android Application for Productivity</li>
+                                    <li>First-class honours.</li>
                                 </ul>
                                 <a href="docs/Federico_Milana_BSc_Thesis.pdf" download class="thesis-link"><i class="fas fa-download" aria-hidden="true"></i> Download Thesis</a>
                             </div>
@@ -294,7 +300,7 @@
 
 
             <section>
-                <h2 class="section-title">Telegram LoRa Bot</h2>
+                <h2 class="section-title">Conversational Persona</h2>
                 <div class="section-content">
                     <div class="carousel">
                         <div class="carousel-content qlora-carousel">
@@ -314,8 +320,7 @@
                             <div class="timeline-content">
                                 <p class="timeline-period">2025</p>
                                 <ul class="timeline-details project-details">
-                                    <li>Fine-tuned LLaMA-3-8B-Instruct on personal WhatsApp group chats using Quantized Low-Rank Adaptation (QLoRA) for efficient training on consumer hardware</li>
-                                    <li>Implemented parameter-efficient fine-tuning techniques to maintain model performance while reducing computational requirements</li>
+                                    <li>Fine-tuned Llama-3-8B-Instruct to emulate a speaker’s bilingual messaging style using speaker-tagged context windows, double-quantised NF4 QLoRA and completion-only SFT (PEFT/TRL), with held-out conversation validation.</li>
                                     <li>Explored Telegram API integration for context-aware conversational responses.</li>
                                 </ul>
                                 <a href="https://github.com/fmilana/TelegramBot" target="_blank" class="item-link">
